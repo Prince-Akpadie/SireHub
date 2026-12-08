@@ -1,16 +1,31 @@
 // app/font.js
-import { Space_Grotesk, Inter } from "next/font/google";
+import localFont from 'next/font/local'
 
-export const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-space-grotesk",
-  display: "swap",
-});
+export const spaceGrotesk = localFont({
+  src: [
+    {
+      path: '../assets/fonts/sora-regular.ttf',
+      weight: '400',
+      style: 'normal',
+    },
+  ],
+  variable: '--font-space-grotesk',
+  display: 'swap',
+})
 
-export const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-inter",
-  display: "swap",
-});
+export const inter = localFont({
+  src: [
+    {
+      path: '../assets/fonts/eudoxus-sans-regular.ttf',
+      weight: '400',
+      style: 'normal',
+    },
+    {
+      path: '../assets/fonts/eudoxus-sans-bold.ttf',
+      weight: '700',
+      style: 'normal',
+    },
+  ],
+  variable: '--font-inter',
+  display: 'swap',
+})
