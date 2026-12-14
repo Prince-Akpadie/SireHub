@@ -1,3 +1,5 @@
+﻿export const dynamic = 'force-dynamic'
+
 import BlogServer from '../components/BlogServer'
 
 export const metadata = {

@@ -1,3 +1,5 @@
+﻿export const dynamic = 'force-dynamic'
+
 'use client'
 
 import React, { useState } from 'react';
@@ -211,10 +213,10 @@ We build solutions that solve real business problems
         <p className="text-md leading-relaxed mt-4" style={{ color: colors.textMuted }}>
           <strong>What makes us different?</strong>
           <br />
-          We are technology agnostic — meaning we select the right tools for each unique project rather than locking you into a single platform. This approach ensures innovative solutions that align precisely with your specific needs.
+          We are technology agnostic â€” meaning we select the right tools for each unique project rather than locking you into a single platform. This approach ensures innovative solutions that align precisely with your specific needs.
         </p>
         <p className="text-md leading-relaxed mt-4" style={{ color: colors.textMuted }}>
-          What truly sets us apart is our dedication to building lasting relationships. We believe in lifetime commitment to our clients through reliable, exceptional, and trustworthy support — from launch day and every day after.
+          What truly sets us apart is our dedication to building lasting relationships. We believe in lifetime commitment to our clients through reliable, exceptional, and trustworthy support â€” from launch day and every day after.
         </p>
       </div>
       
@@ -229,37 +231,37 @@ We build solutions that solve real business problems
         <div className="space-y-4">
           <div>
             <strong className="block text-[#17012C] mb-1">1. Speed That Respects Your Time</strong>
-            <p className="text-sm" style={{ color: colors.textMuted }}>We deliver working MVPs in 2–4 weeks — fast enough to maintain momentum, thorough enough to deliver quality.</p>
+            <p className="text-sm" style={{ color: colors.textMuted }}>We deliver working MVPs in 2â€“4 weeks â€” fast enough to maintain momentum, thorough enough to deliver quality.</p>
           </div>
           
           <div>
-            <strong className="block text-[#17012C] mb-1">2. Technology Agnostic — We Speak Your Language</strong>
+            <strong className="block text-[#17012C] mb-1">2. Technology Agnostic â€” We Speak Your Language</strong>
             <p className="text-sm" style={{ color: colors.textMuted }}>We listen to your needs first, then select the right technology for your project.</p>
           </div>
           
           <div>
             <strong className="block text-[#17012C] mb-1">3. Built for Business Success</strong>
-            <p className="text-sm" style={{ color: colors.textMuted }}>Every line of code serves a business goal — whether automating workflows, generating leads, or improving operational efficiency.</p>
+            <p className="text-sm" style={{ color: colors.textMuted }}>Every line of code serves a business goal â€” whether automating workflows, generating leads, or improving operational efficiency.</p>
           </div>
           
           <div>
             <strong className="block text-[#17012C] mb-1">4. Lifetime Commitment Beyond Launch</strong>
-            <p className="text-sm" style={{ color: colors.textMuted }}>We provide ongoing support, regular maintenance, and a dedicated team invested in your long-term success — before, during, and after launch.</p>
+            <p className="text-sm" style={{ color: colors.textMuted }}>We provide ongoing support, regular maintenance, and a dedicated team invested in your long-term success â€” before, during, and after launch.</p>
           </div>
           
           <div>
             <strong className="block text-[#17012C] mb-1">5. Performance-Driven Results</strong>
-            <p className="text-sm" style={{ color: colors.textMuted }}>We build solutions designed to deliver measurable outcomes — increased sales, faster operations, and improved user engagement.</p>
+            <p className="text-sm" style={{ color: colors.textMuted }}>We build solutions designed to deliver measurable outcomes â€” increased sales, faster operations, and improved user engagement.</p>
           </div>
           
           <div>
             <strong className="block text-[#17012C] mb-1">6. Local Roots, Global Reach</strong>
-            <p className="text-sm" style={{ color: colors.textMuted }}>Based in Accra, we understand the local business landscape — from mobile money integrations to offline-first considerations — while serving clients worldwide based on real expirience.</p>
+            <p className="text-sm" style={{ color: colors.textMuted }}>Based in Accra, we understand the local business landscape â€” from mobile money integrations to offline-first considerations â€” while serving clients worldwide based on real expirience.</p>
           </div>
           
           <div>
             <strong className="block text-[#17012C] mb-1">7. Built on Referrals</strong>
-            <p className="text-sm" style={{ color: colors.textMuted }}>Our growth comes from client referrals and trusted partnerships — a testament to the quality and reliability of our work.</p>
+            <p className="text-sm" style={{ color: colors.textMuted }}>Our growth comes from client referrals and trusted partnerships â€” a testament to the quality and reliability of our work.</p>
           </div>
           
           <div>

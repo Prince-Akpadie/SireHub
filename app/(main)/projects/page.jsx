@@ -1,3 +1,5 @@
+﻿export const dynamic = 'force-dynamic'
+
 import { client } from '@/sanity/lib/client'
 import { PROJECTS_QUERY } from '@/sanity/lib/queries'
 import { groq } from 'next-sanity'

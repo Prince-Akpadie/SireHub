@@ -1,3 +1,5 @@
+﻿export const dynamic = 'force-dynamic'
+
 import NavBar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Banner from "./components/Banner";
