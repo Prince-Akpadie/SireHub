@@ -32,3 +32,5 @@ A modern, high-performance website and content management system for SireHub, a 
    ```bash
    git clone https://github.com/Prince-Akpadie/SireHub.git
    cd SireHub
+
+<!-- deploy trigger 2026-12-14 14:36:21 -->
